@@ -90,3 +90,11 @@ create super user
 Running aplication
 
 - `python manage.py runserver`  
+
+Running app RentalPPM-API di linode server
+1. masuk ke ssh server 
+2. ketik command `ls` di ssh
+3. cari folder apippm, masuk dengan command `cd apippm`
+4. lalu aktifkan virtual environment dengan command `source ven/bin/activate`
+5. ketik ls lagi, dan masuk ke folder RentalPPM-API
+6. jalankan command `screen python manage.py runserver 0.0.0.0:8089`
